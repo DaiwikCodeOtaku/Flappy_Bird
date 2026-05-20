@@ -22,9 +22,3 @@ This project started as a standard clone to practice writing structured code, bu
 * **Pixel Boundaries:** Implemented bounding-box collision detection that smoothly freezes the canvas environment and renders a custom visual "Game Over" overlay HUD directly onto the canvas.
 
 ---
-
-## 🚀 How to Run Locally
-
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
