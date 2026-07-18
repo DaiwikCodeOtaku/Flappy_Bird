@@ -2,7 +2,7 @@
 
 A responsive, lightweight rewrite of the classic mobile game built completely from scratch using native JavaScript and HTML5 Canvas. No external frameworks or engine wrappers.
 
-👉 **[PLAY THE GAME LIVE HERE](ADD_YOUR_GITHUB_PAGES_LINK_HERE)**
+👉 **[PLAY THE GAME LIVE HERE](https://daiwikcodeotaku.github.io/Flappy_Bird/)**
 
 ---
 
